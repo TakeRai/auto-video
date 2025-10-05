@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Node/TypeScript
+node_modules/
+dist/
+*.log
+
+# Env/Secrets
+.env
+.env.*
+
+# Outputs
+outputs/
+
+# Editor/Obsidian
+.obsidian/
