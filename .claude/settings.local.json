@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh issue comment:*)",
+      "WebFetch(domain:elevenlabs.io)"
+    ],
+    "deny": []
+  }
+}

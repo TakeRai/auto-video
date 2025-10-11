@@ -6,12 +6,29 @@ node_modules/
 dist/
 *.log
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
 # Env/Secrets
 .env
 .env.*
 
 # Outputs
 outputs/
+*/output/*.wav
+*/output/*.txt
+*/output/*.mp3
+*/output/*.mp4
+
+# Credentials
+token.pickle
 
 # Editor/Obsidian
 .obsidian/
